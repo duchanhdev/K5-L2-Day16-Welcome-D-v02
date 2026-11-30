@@ -282,7 +282,7 @@ Phương pháp đề xuất: **P2 DINOv2**.
 |---|---|---|
 | Nguyễn Đức Hạnh | Thu thập dữ liệu BDD100K MOT (24 video, 109 ảnh) | `data/`, lịch sử commit |
 | Nguyễn Tiến Thịnh | Kiểm bằng mắt 40 cặp ảnh và mức che khuất của 24 cảnh (kiểm mù) | `labels/pairs_Th_nh_Nguy_n.csv`, `labels/occlusion_Th_nh_Nguy_n.csv` |
-| Hoàng Mạnh Hùng | TODO (gợi ý: người kiểm 2, thống nhất tranh chấp) | `labels/*_final.csv`, kappa trong `reports/summary.md` |
+| Hoàng Mạnh Hùng |  Thu thập dữ liệu, rà soát lại dữ liệu (300 ảnh) | `labels/*_final.csv`, kappa trong `reports/summary.md` |
 | Cả nhóm | Chốt định nghĩa và quyết định 4 giai đoạn, phân tích lỗi | `config.yaml`, README |
 
 Bước demo:
