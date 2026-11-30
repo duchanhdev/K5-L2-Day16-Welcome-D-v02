@@ -1,0 +1,40 @@
+{
+  "n_anh": 109,
+  "n_canh_that": 24,
+  "phuong_phap_de_xuat": "P2_dinov2",
+  "nguong": {
+    "P1": 14.0,
+    "P2": 0.18,
+    "P3": [
+      0.0,
+      0.18
+    ]
+  },
+  "f1_dev": {
+    "P1_phash": 0.956043956043956,
+    "P2_dinov2": 1.0,
+    "P3_phash_hoac_dinov2": 1.0
+  },
+  "n_cum_de_xuat": 23,
+  "o_bi_che": [
+    "m1_ngay_mua"
+  ],
+  "o_trong": [
+    "m1_ngay_suong",
+    "m1_dem_suong",
+    "m2_ben_it",
+    "m2_ben_mot_phan",
+    "m2_ben_nang",
+    "m2_sau_it",
+    "m2_sau_mot_phan",
+    "m2_sau_nang"
+  ],
+  "tong_thieu_dem_anh": 32,
+  "tong_thieu_dem_canh": 34,
+  "cap_da_kiem": "40/40",
+  "precision_mau_kiem": "13/27 = 0.481",
+  "bo_sot_trong_mau": "0/13 = 0.000",
+  "mat_khop_gia_dinh_video": "38/40 = 0.950",
+  "canh_co_nhan_che_khuat": "24/24",
+  "python": "3.15.2"
+}

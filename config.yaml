@@ -1,0 +1,71 @@
+# Cấu hình đề D - mọi quyết định đã chốt ở 4 giai đoạn nằm tại đây.
+seed: 16
+status: completed                   # nhóm đã gán nhãn xong và xác nhận quyền
+pool_name: bdd100k-mot-val-24seq-109img
+
+data:
+  images_dir: data
+  metadata: data/metadata.csv       # sample_id, path, scene_id (= video), weather, timeofday, scene
+  fps: 5                            # BDD100K MOT: 5 khung/giây
+
+# ---------------- Giai đoạn 1: ma trận độ phủ ----------------
+matrices:
+  m1:
+    title: "Thời điểm × Thời tiết"
+    axes:
+      thoi_diem:
+        source: timeofday
+        values: [ngay, dem]
+        map: {daytime: ngay, night: dem, "dawn/dusk": dem}          # chạng vạng = thiếu sáng -> Đêm
+      thoi_tiet:
+        source: weather
+        values: [quang, mua, suong]
+        map: {clear: quang, overcast: quang, "partly cloudy": quang, rainy: mua, foggy: suong}
+        # snowy, undefined -> không thuộc trục -> unknown
+  m2:
+    title: "Góc camera × Mức che khuất"
+    axes:
+      goc_camera:
+        constant: truoc                 # toàn bộ dữ liệu là dashcam trước
+        values: [truoc, ben, sau]
+      che_khuat:
+        source: occlusion               # lấy từ nhãn bằng mắt (ứng dụng gán nhãn), theo cảnh
+        values: [it, mot_phan, nang]
+
+quota:
+  default: 4                            # điều kiện khó: Đêm, Mưa, Sương, che Nặng, góc Bên/Sau
+  overrides:
+    m1_ngay_quang: 3
+    m2_truoc_it: 3
+    m2_truoc_mot_phan: 3
+
+# ---------------- Giai đoạn 2: kỹ thuật và ngưỡng ----------------
+features:
+  phash_size: 8                         # 64 bit
+  dinov2_model: dinov2_vits14
+  dinov2_input: [224, 392]              # bội số của 14, giữ tỉ lệ 16:9
+threshold_search:
+  phash: [0, 32, 1]                     # từ, đến, bước (Hamming)
+  dinov2: [0.0, 0.60, 0.01]             # cosine distance
+  criterion: f1                         # F1 theo cặp cao nhất trên dev; hòa -> ngưỡng nhỏ nhất
+proposed: auto                          # auto = phương pháp có F1 dev cao nhất trong P1/P2/P3
+
+# ---------------- Giai đoạn 4: kiểm chứng và thu bù ----------------
+review:
+  per_stratum: 10                       # 4 tầng x 10 = 40 cặp
+  random_controls: 3                    # mỗi tầng giữ 3 cặp ngẫu nhiên làm đối chứng (chống lệch do lọc trước)
+plan:
+  scenes_per_trip: 1
+
+manifest:
+  source_name: "BDD100K MOT 2020 val (bản đóng gói dronefreak/BDD100K-MOT)"
+  source_url: "https://huggingface.co/datasets/dronefreak/BDD100K-MOT"
+  source_version: "MOT 2020 val; nhãn điều kiện từ dgural/bdd100k"
+  access_date: "2026-11-30"
+  license_ref: "BDD100K License (https://doc.bdd100k.com/license.html) - phi thương mại"
+  rights_status: allowed
+  approved_use: "lab giáo dục, phi thương mại"
+  rights_checked_on: "2026-11-30"
+  rights_checked_by: "Nguyễn Tiến Thịnh"
+  share_allowed: review
+  transformations: "lấy chuỗi 3-6 khung liên tiếp; lưu lại JPEG q95"

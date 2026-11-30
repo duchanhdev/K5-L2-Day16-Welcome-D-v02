@@ -1,0 +1,8 @@
+cell_id,target,n_anh,n_canh,n_cum_thuat_toan,thieu_neu_dem_anh,thieu_neu_dem_canh,ket_luan,ket_luan_thuat_toan,ket_luan_neu_dem_anh
+m1_ngay_quang,3.0,24,6,6,0.0,0.0,du,du,du
+m1_ngay_mua,4.0,9,2,2,0.0,2.0,bi_che,bi_che,du
+m1_ngay_suong,4.0,0,0,0,4.0,4.0,trong,trong,trong
+m1_dem_quang,4.0,36,8,7,0.0,0.0,du,du,du
+m1_dem_mua,4.0,20,4,4,0.0,0.0,du,du,du
+m1_dem_suong,4.0,0,0,0,4.0,4.0,trong,trong,trong
+unknown,,20,4,4,,,,,

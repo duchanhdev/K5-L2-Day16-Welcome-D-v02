@@ -1,1 +1,16 @@
 cell_id,target
+m1_ngay_quang,3
+m1_ngay_mua,4
+m1_ngay_suong,4
+m1_dem_quang,4
+m1_dem_mua,4
+m1_dem_suong,4
+m2_truoc_it,3
+m2_truoc_mot_phan,3
+m2_truoc_nang,4
+m2_ben_it,4
+m2_ben_mot_phan,4
+m2_ben_nang,4
+m2_sau_it,4
+m2_sau_mot_phan,4
+m2_sau_nang,4

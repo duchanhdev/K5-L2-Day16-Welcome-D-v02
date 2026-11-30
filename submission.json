@@ -16,22 +16,27 @@
     }
   ],
   "track": "D",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "bdd100k-mot-val-24seq-109img",
     "evaluation_unit": "scene",
     "baseline": {
-      "name": "",
+      "name": "B0: đếm ảnh trước khi gộp (mỗi ảnh = 1 cảnh)",
       "seed": null
     },
     "proposed": {
-      "name": "",
-      "seed": null
+      "name": "P2_dinov2: gộp ảnh gần trùng, đếm cảnh sau khi gộp",
+      "seed": 16
     },
-    "split_rule": "",
-    "verification_rule": "",
+    "split_rule": "Chia 24 video thành dev/test 12/12 theo video, phân tầng theo tổ hợp nhãn gốc (timeofday, weather), seed 16. Ngưỡng chọn trên dev (F1 theo cặp cao nhất), báo kết quả trên test; ma trận độ phủ tính trên toàn bộ 109 ảnh.",
+    "verification_rule": "Cảnh thật = mã video BDD100K (1 video = 1 chuỗi khung liên tiếp). Kiểm bằng mắt 40 cặp chia 4 tầng, lọc trước bằng DINOv2 + 3 cặp ngẫu nhiên đối chứng mỗi tầng, kiểm mù qua ứng dụng Streamlit, nhiều người kiểm, Cohen's kappa.",
     "scene_basis": "verified",
-    "coverage_axes": [],
-    "grouping_rule": ""
+    "coverage_axes": [
+      "thoi_diem",
+      "thoi_tiet",
+      "goc_camera",
+      "che_khuat"
+    ],
+    "grouping_rule": "Đồ thị gần trùng + thành phần liên thông. P1 pHash 64 bit Hamming <= 14; P2 DINOv2 ViT-S/14 cosine distance <= 0.18; P3 pHash <= 0 HOẶC DINOv2 <= 0.18. Thuật toán không dùng mã video."
   }
 }

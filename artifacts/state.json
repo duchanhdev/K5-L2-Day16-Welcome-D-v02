@@ -1,0 +1,42 @@
+{
+  "thresholds": {
+    "P1": 14.0,
+    "P2": 0.18,
+    "P3": [
+      0.0,
+      0.18
+    ]
+  },
+  "dev_f1": {
+    "P1_phash": 0.956043956043956,
+    "P2_dinov2": 1.0,
+    "P3_phash_hoac_dinov2": 1.0
+  },
+  "proposed": "P2_dinov2",
+  "roles": {
+    "b216243d-ad4306b9": "dev",
+    "b1fbaab8-68db7df7": "test",
+    "b21c86ac-71205084": "dev",
+    "b21c86ac-0dc77d82": "test",
+    "b23a79d1-e434acaa": "dev",
+    "b21c86ac-2eb7ba16": "test",
+    "b1e1a7b8-0aec80e8": "dev",
+    "b2036451-aa924fd1": "test",
+    "b250fb0c-01a1b8d3": "dev",
+    "b251064f-8d92db81": "test",
+    "b251064f-4696b75e": "dev",
+    "b251064f-5f6b663e": "test",
+    "b23493b1-3200de1c": "dev",
+    "b23b2649-1a78948d": "test",
+    "b1e9ee0e-67e26f2e": "dev",
+    "b2156f8e-72e1547c": "test",
+    "b255cd6c-2f889586": "dev",
+    "b242929f-3051abca": "test",
+    "b251b746-00138418": "dev",
+    "b2505382-de5238f0": "test",
+    "b23f7012-fab06dac": "dev",
+    "b24380ab-6dbeb908": "test",
+    "b255cd6c-5ccba454": "dev",
+    "b255cd6c-0bdf0ac7": "test"
+  }
+}

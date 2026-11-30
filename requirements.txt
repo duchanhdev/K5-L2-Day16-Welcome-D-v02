@@ -1,0 +1,11 @@
+numpy>=2.0
+pandas>=2.2
+pillow>=10.0
+imagehash>=4.3
+scikit-learn>=1.4
+matplotlib>=3.8
+pyyaml>=6.0
+streamlit>=1.40
+# torch + torchvision (CPU là đủ) - cho DINOv2 ViT-S/14 qua torch.hub; đã chạy với torch 2.15.0 / torchvision 0.29.2
+torch
+torchvision

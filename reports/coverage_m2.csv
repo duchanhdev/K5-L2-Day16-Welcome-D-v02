@@ -1,0 +1,10 @@
+cell_id,target,n_anh,n_canh,n_cum_thuat_toan,thieu_neu_dem_anh,thieu_neu_dem_canh,ket_luan,ket_luan_thuat_toan,ket_luan_neu_dem_anh
+m2_truoc_it,3,22,5,5,0.0,0.0,du,du,du
+m2_truoc_mot_phan,3,47,11,11,0.0,0.0,du,du,du
+m2_truoc_nang,4,40,8,8,0.0,0.0,du,du,du
+m2_ben_it,4,0,0,0,4.0,4.0,trong,trong,trong
+m2_ben_mot_phan,4,0,0,0,4.0,4.0,trong,trong,trong
+m2_ben_nang,4,0,0,0,4.0,4.0,trong,trong,trong
+m2_sau_it,4,0,0,0,4.0,4.0,trong,trong,trong
+m2_sau_mot_phan,4,0,0,0,4.0,4.0,trong,trong,trong
+m2_sau_nang,4,0,0,0,4.0,4.0,trong,trong,trong
