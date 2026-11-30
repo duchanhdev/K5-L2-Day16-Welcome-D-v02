@@ -1,148 +1,110 @@
 sample_id,path,scene_id,weather,timeofday,scene
-b1ca2e5d-84cf9134-0000001.jpg,images/b1ca2e5d-84cf9134-0000001.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000002.jpg,images/b1ca2e5d-84cf9134-0000002.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000003.jpg,images/b1ca2e5d-84cf9134-0000003.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000004.jpg,images/b1ca2e5d-84cf9134-0000004.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000005.jpg,images/b1ca2e5d-84cf9134-0000005.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000006.jpg,images/b1ca2e5d-84cf9134-0000006.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000007.jpg,images/b1ca2e5d-84cf9134-0000007.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000008.jpg,images/b1ca2e5d-84cf9134-0000008.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000009.jpg,images/b1ca2e5d-84cf9134-0000009.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000010.jpg,images/b1ca2e5d-84cf9134-0000010.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000011.jpg,images/b1ca2e5d-84cf9134-0000011.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000012.jpg,images/b1ca2e5d-84cf9134-0000012.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000013.jpg,images/b1ca2e5d-84cf9134-0000013.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000014.jpg,images/b1ca2e5d-84cf9134-0000014.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000015.jpg,images/b1ca2e5d-84cf9134-0000015.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000016.jpg,images/b1ca2e5d-84cf9134-0000016.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000017.jpg,images/b1ca2e5d-84cf9134-0000017.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000018.jpg,images/b1ca2e5d-84cf9134-0000018.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000019.jpg,images/b1ca2e5d-84cf9134-0000019.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000020.jpg,images/b1ca2e5d-84cf9134-0000020.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ca2e5d-84cf9134-0000021.jpg,images/b1ca2e5d-84cf9134-0000021.jpg,b1ca2e5d-84cf9134,clear,night,city street
-b1ceb32e-51852abe-0000001.jpg,images/b1ceb32e-51852abe-0000001.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000002.jpg,images/b1ceb32e-51852abe-0000002.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000003.jpg,images/b1ceb32e-51852abe-0000003.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000004.jpg,images/b1ceb32e-51852abe-0000004.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000005.jpg,images/b1ceb32e-51852abe-0000005.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000006.jpg,images/b1ceb32e-51852abe-0000006.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000007.jpg,images/b1ceb32e-51852abe-0000007.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000008.jpg,images/b1ceb32e-51852abe-0000008.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000009.jpg,images/b1ceb32e-51852abe-0000009.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000010.jpg,images/b1ceb32e-51852abe-0000010.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000011.jpg,images/b1ceb32e-51852abe-0000011.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000012.jpg,images/b1ceb32e-51852abe-0000012.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000013.jpg,images/b1ceb32e-51852abe-0000013.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000014.jpg,images/b1ceb32e-51852abe-0000014.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000015.jpg,images/b1ceb32e-51852abe-0000015.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000016.jpg,images/b1ceb32e-51852abe-0000016.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000017.jpg,images/b1ceb32e-51852abe-0000017.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000018.jpg,images/b1ceb32e-51852abe-0000018.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000019.jpg,images/b1ceb32e-51852abe-0000019.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000020.jpg,images/b1ceb32e-51852abe-0000020.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1ceb32e-51852abe-0000021.jpg,images/b1ceb32e-51852abe-0000021.jpg,b1ceb32e-51852abe,clear,dawn/dusk,city street
-b1d0a191-5490450b-0000001.jpg,images/b1d0a191-5490450b-0000001.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000002.jpg,images/b1d0a191-5490450b-0000002.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000003.jpg,images/b1d0a191-5490450b-0000003.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000004.jpg,images/b1d0a191-5490450b-0000004.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000005.jpg,images/b1d0a191-5490450b-0000005.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000006.jpg,images/b1d0a191-5490450b-0000006.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000007.jpg,images/b1d0a191-5490450b-0000007.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000008.jpg,images/b1d0a191-5490450b-0000008.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000009.jpg,images/b1d0a191-5490450b-0000009.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000010.jpg,images/b1d0a191-5490450b-0000010.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000011.jpg,images/b1d0a191-5490450b-0000011.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000012.jpg,images/b1d0a191-5490450b-0000012.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000013.jpg,images/b1d0a191-5490450b-0000013.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000014.jpg,images/b1d0a191-5490450b-0000014.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000015.jpg,images/b1d0a191-5490450b-0000015.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000016.jpg,images/b1d0a191-5490450b-0000016.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000017.jpg,images/b1d0a191-5490450b-0000017.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000018.jpg,images/b1d0a191-5490450b-0000018.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000019.jpg,images/b1d0a191-5490450b-0000019.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000020.jpg,images/b1d0a191-5490450b-0000020.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d0a191-5490450b-0000021.jpg,images/b1d0a191-5490450b-0000021.jpg,b1d0a191-5490450b,snowy,daytime,residential
-b1d7b3ac-995f9d8a-0000001.jpg,images/b1d7b3ac-995f9d8a-0000001.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000002.jpg,images/b1d7b3ac-995f9d8a-0000002.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000003.jpg,images/b1d7b3ac-995f9d8a-0000003.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000004.jpg,images/b1d7b3ac-995f9d8a-0000004.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000005.jpg,images/b1d7b3ac-995f9d8a-0000005.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000006.jpg,images/b1d7b3ac-995f9d8a-0000006.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000007.jpg,images/b1d7b3ac-995f9d8a-0000007.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000008.jpg,images/b1d7b3ac-995f9d8a-0000008.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000009.jpg,images/b1d7b3ac-995f9d8a-0000009.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000010.jpg,images/b1d7b3ac-995f9d8a-0000010.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000011.jpg,images/b1d7b3ac-995f9d8a-0000011.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000012.jpg,images/b1d7b3ac-995f9d8a-0000012.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000013.jpg,images/b1d7b3ac-995f9d8a-0000013.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000014.jpg,images/b1d7b3ac-995f9d8a-0000014.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000015.jpg,images/b1d7b3ac-995f9d8a-0000015.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000016.jpg,images/b1d7b3ac-995f9d8a-0000016.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000017.jpg,images/b1d7b3ac-995f9d8a-0000017.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000018.jpg,images/b1d7b3ac-995f9d8a-0000018.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000019.jpg,images/b1d7b3ac-995f9d8a-0000019.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000020.jpg,images/b1d7b3ac-995f9d8a-0000020.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d7b3ac-995f9d8a-0000021.jpg,images/b1d7b3ac-995f9d8a-0000021.jpg,b1d7b3ac-995f9d8a,clear,daytime,residential
-b1d968b9-563405f4-0000001.jpg,images/b1d968b9-563405f4-0000001.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000002.jpg,images/b1d968b9-563405f4-0000002.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000003.jpg,images/b1d968b9-563405f4-0000003.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000004.jpg,images/b1d968b9-563405f4-0000004.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000005.jpg,images/b1d968b9-563405f4-0000005.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000006.jpg,images/b1d968b9-563405f4-0000006.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000007.jpg,images/b1d968b9-563405f4-0000007.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000008.jpg,images/b1d968b9-563405f4-0000008.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000009.jpg,images/b1d968b9-563405f4-0000009.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000010.jpg,images/b1d968b9-563405f4-0000010.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000011.jpg,images/b1d968b9-563405f4-0000011.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000012.jpg,images/b1d968b9-563405f4-0000012.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000013.jpg,images/b1d968b9-563405f4-0000013.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000014.jpg,images/b1d968b9-563405f4-0000014.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000015.jpg,images/b1d968b9-563405f4-0000015.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000016.jpg,images/b1d968b9-563405f4-0000016.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000017.jpg,images/b1d968b9-563405f4-0000017.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000018.jpg,images/b1d968b9-563405f4-0000018.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000019.jpg,images/b1d968b9-563405f4-0000019.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000020.jpg,images/b1d968b9-563405f4-0000020.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1d968b9-563405f4-0000021.jpg,images/b1d968b9-563405f4-0000021.jpg,b1d968b9-563405f4,overcast,daytime,city street
-b1e1a7b8-a7426a97-0000001.jpg,images/b1e1a7b8-a7426a97-0000001.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000002.jpg,images/b1e1a7b8-a7426a97-0000002.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000003.jpg,images/b1e1a7b8-a7426a97-0000003.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000004.jpg,images/b1e1a7b8-a7426a97-0000004.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000005.jpg,images/b1e1a7b8-a7426a97-0000005.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000006.jpg,images/b1e1a7b8-a7426a97-0000006.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000007.jpg,images/b1e1a7b8-a7426a97-0000007.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000008.jpg,images/b1e1a7b8-a7426a97-0000008.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000009.jpg,images/b1e1a7b8-a7426a97-0000009.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000010.jpg,images/b1e1a7b8-a7426a97-0000010.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000011.jpg,images/b1e1a7b8-a7426a97-0000011.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000012.jpg,images/b1e1a7b8-a7426a97-0000012.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000013.jpg,images/b1e1a7b8-a7426a97-0000013.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000014.jpg,images/b1e1a7b8-a7426a97-0000014.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000015.jpg,images/b1e1a7b8-a7426a97-0000015.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000016.jpg,images/b1e1a7b8-a7426a97-0000016.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000017.jpg,images/b1e1a7b8-a7426a97-0000017.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000018.jpg,images/b1e1a7b8-a7426a97-0000018.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000019.jpg,images/b1e1a7b8-a7426a97-0000019.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000020.jpg,images/b1e1a7b8-a7426a97-0000020.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1e1a7b8-a7426a97-0000021.jpg,images/b1e1a7b8-a7426a97-0000021.jpg,b1e1a7b8-a7426a97,rainy,daytime,highway
-b1f25ff6-1ddb7e43-0000001.jpg,images/b1f25ff6-1ddb7e43-0000001.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000002.jpg,images/b1f25ff6-1ddb7e43-0000002.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000003.jpg,images/b1f25ff6-1ddb7e43-0000003.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000004.jpg,images/b1f25ff6-1ddb7e43-0000004.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000005.jpg,images/b1f25ff6-1ddb7e43-0000005.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000006.jpg,images/b1f25ff6-1ddb7e43-0000006.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000007.jpg,images/b1f25ff6-1ddb7e43-0000007.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000008.jpg,images/b1f25ff6-1ddb7e43-0000008.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000009.jpg,images/b1f25ff6-1ddb7e43-0000009.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000010.jpg,images/b1f25ff6-1ddb7e43-0000010.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000011.jpg,images/b1f25ff6-1ddb7e43-0000011.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000012.jpg,images/b1f25ff6-1ddb7e43-0000012.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000013.jpg,images/b1f25ff6-1ddb7e43-0000013.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000014.jpg,images/b1f25ff6-1ddb7e43-0000014.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000015.jpg,images/b1f25ff6-1ddb7e43-0000015.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000016.jpg,images/b1f25ff6-1ddb7e43-0000016.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000017.jpg,images/b1f25ff6-1ddb7e43-0000017.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000018.jpg,images/b1f25ff6-1ddb7e43-0000018.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000019.jpg,images/b1f25ff6-1ddb7e43-0000019.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000020.jpg,images/b1f25ff6-1ddb7e43-0000020.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
-b1f25ff6-1ddb7e43-0000021.jpg,images/b1f25ff6-1ddb7e43-0000021.jpg,b1f25ff6-1ddb7e43,partly cloudy,daytime,residential
+b1e1a7b8-0aec80e8-0000078.jpg,images/b1e1a7b8-0aec80e8-0000078.jpg,b1e1a7b8-0aec80e8,rainy,dawn/dusk,city street
+b1e1a7b8-0aec80e8-0000079.jpg,images/b1e1a7b8-0aec80e8-0000079.jpg,b1e1a7b8-0aec80e8,rainy,dawn/dusk,city street
+b1e1a7b8-0aec80e8-0000080.jpg,images/b1e1a7b8-0aec80e8-0000080.jpg,b1e1a7b8-0aec80e8,rainy,dawn/dusk,city street
+b1e1a7b8-0aec80e8-0000081.jpg,images/b1e1a7b8-0aec80e8-0000081.jpg,b1e1a7b8-0aec80e8,rainy,dawn/dusk,city street
+b1e1a7b8-0aec80e8-0000082.jpg,images/b1e1a7b8-0aec80e8-0000082.jpg,b1e1a7b8-0aec80e8,rainy,dawn/dusk,city street
+b1e9ee0e-67e26f2e-0000093.jpg,images/b1e9ee0e-67e26f2e-0000093.jpg,b1e9ee0e-67e26f2e,rainy,daytime,parking lot
+b1e9ee0e-67e26f2e-0000094.jpg,images/b1e9ee0e-67e26f2e-0000094.jpg,b1e9ee0e-67e26f2e,rainy,daytime,parking lot
+b1e9ee0e-67e26f2e-0000095.jpg,images/b1e9ee0e-67e26f2e-0000095.jpg,b1e9ee0e-67e26f2e,rainy,daytime,parking lot
+b1e9ee0e-67e26f2e-0000096.jpg,images/b1e9ee0e-67e26f2e-0000096.jpg,b1e9ee0e-67e26f2e,rainy,daytime,parking lot
+b1e9ee0e-67e26f2e-0000097.jpg,images/b1e9ee0e-67e26f2e-0000097.jpg,b1e9ee0e-67e26f2e,rainy,daytime,parking lot
+b1fbaab8-68db7df7-0000145.jpg,images/b1fbaab8-68db7df7-0000145.jpg,b1fbaab8-68db7df7,clear,dawn/dusk,highway
+b1fbaab8-68db7df7-0000146.jpg,images/b1fbaab8-68db7df7-0000146.jpg,b1fbaab8-68db7df7,clear,dawn/dusk,highway
+b1fbaab8-68db7df7-0000147.jpg,images/b1fbaab8-68db7df7-0000147.jpg,b1fbaab8-68db7df7,clear,dawn/dusk,highway
+b1fbaab8-68db7df7-0000148.jpg,images/b1fbaab8-68db7df7-0000148.jpg,b1fbaab8-68db7df7,clear,dawn/dusk,highway
+b2036451-aa924fd1-0000154.jpg,images/b2036451-aa924fd1-0000154.jpg,b2036451-aa924fd1,rainy,dawn/dusk,residential
+b2036451-aa924fd1-0000155.jpg,images/b2036451-aa924fd1-0000155.jpg,b2036451-aa924fd1,rainy,dawn/dusk,residential
+b2036451-aa924fd1-0000156.jpg,images/b2036451-aa924fd1-0000156.jpg,b2036451-aa924fd1,rainy,dawn/dusk,residential
+b2036451-aa924fd1-0000157.jpg,images/b2036451-aa924fd1-0000157.jpg,b2036451-aa924fd1,rainy,dawn/dusk,residential
+b2036451-aa924fd1-0000158.jpg,images/b2036451-aa924fd1-0000158.jpg,b2036451-aa924fd1,rainy,dawn/dusk,residential
+b2036451-aa924fd1-0000159.jpg,images/b2036451-aa924fd1-0000159.jpg,b2036451-aa924fd1,rainy,dawn/dusk,residential
+b2156f8e-72e1547c-0000163.jpg,images/b2156f8e-72e1547c-0000163.jpg,b2156f8e-72e1547c,rainy,daytime,highway
+b2156f8e-72e1547c-0000164.jpg,images/b2156f8e-72e1547c-0000164.jpg,b2156f8e-72e1547c,rainy,daytime,highway
+b2156f8e-72e1547c-0000165.jpg,images/b2156f8e-72e1547c-0000165.jpg,b2156f8e-72e1547c,rainy,daytime,highway
+b2156f8e-72e1547c-0000166.jpg,images/b2156f8e-72e1547c-0000166.jpg,b2156f8e-72e1547c,rainy,daytime,highway
+b216243d-ad4306b9-0000096.jpg,images/b216243d-ad4306b9-0000096.jpg,b216243d-ad4306b9,clear,dawn/dusk,city street
+b216243d-ad4306b9-0000097.jpg,images/b216243d-ad4306b9-0000097.jpg,b216243d-ad4306b9,clear,dawn/dusk,city street
+b216243d-ad4306b9-0000098.jpg,images/b216243d-ad4306b9-0000098.jpg,b216243d-ad4306b9,clear,dawn/dusk,city street
+b216243d-ad4306b9-0000099.jpg,images/b216243d-ad4306b9-0000099.jpg,b216243d-ad4306b9,clear,dawn/dusk,city street
+b21c86ac-0dc77d82-0000149.jpg,images/b21c86ac-0dc77d82-0000149.jpg,b21c86ac-0dc77d82,overcast,dawn/dusk,city street
+b21c86ac-0dc77d82-0000150.jpg,images/b21c86ac-0dc77d82-0000150.jpg,b21c86ac-0dc77d82,overcast,dawn/dusk,city street
+b21c86ac-0dc77d82-0000151.jpg,images/b21c86ac-0dc77d82-0000151.jpg,b21c86ac-0dc77d82,overcast,dawn/dusk,city street
+b21c86ac-0dc77d82-0000152.jpg,images/b21c86ac-0dc77d82-0000152.jpg,b21c86ac-0dc77d82,overcast,dawn/dusk,city street
+b21c86ac-0dc77d82-0000153.jpg,images/b21c86ac-0dc77d82-0000153.jpg,b21c86ac-0dc77d82,overcast,dawn/dusk,city street
+b21c86ac-2eb7ba16-0000118.jpg,images/b21c86ac-2eb7ba16-0000118.jpg,b21c86ac-2eb7ba16,partly cloudy,dawn/dusk,city street
+b21c86ac-2eb7ba16-0000119.jpg,images/b21c86ac-2eb7ba16-0000119.jpg,b21c86ac-2eb7ba16,partly cloudy,dawn/dusk,city street
+b21c86ac-2eb7ba16-0000120.jpg,images/b21c86ac-2eb7ba16-0000120.jpg,b21c86ac-2eb7ba16,partly cloudy,dawn/dusk,city street
+b21c86ac-2eb7ba16-0000121.jpg,images/b21c86ac-2eb7ba16-0000121.jpg,b21c86ac-2eb7ba16,partly cloudy,dawn/dusk,city street
+b21c86ac-2eb7ba16-0000122.jpg,images/b21c86ac-2eb7ba16-0000122.jpg,b21c86ac-2eb7ba16,partly cloudy,dawn/dusk,city street
+b21c86ac-71205084-0000006.jpg,images/b21c86ac-71205084-0000006.jpg,b21c86ac-71205084,overcast,dawn/dusk,city street
+b21c86ac-71205084-0000007.jpg,images/b21c86ac-71205084-0000007.jpg,b21c86ac-71205084,overcast,dawn/dusk,city street
+b21c86ac-71205084-0000008.jpg,images/b21c86ac-71205084-0000008.jpg,b21c86ac-71205084,overcast,dawn/dusk,city street
+b21c86ac-71205084-0000009.jpg,images/b21c86ac-71205084-0000009.jpg,b21c86ac-71205084,overcast,dawn/dusk,city street
+b21c86ac-71205084-0000010.jpg,images/b21c86ac-71205084-0000010.jpg,b21c86ac-71205084,overcast,dawn/dusk,city street
+b23493b1-3200de1c-0000002.jpg,images/b23493b1-3200de1c-0000002.jpg,b23493b1-3200de1c,partly cloudy,daytime,city street
+b23493b1-3200de1c-0000003.jpg,images/b23493b1-3200de1c-0000003.jpg,b23493b1-3200de1c,partly cloudy,daytime,city street
+b23493b1-3200de1c-0000004.jpg,images/b23493b1-3200de1c-0000004.jpg,b23493b1-3200de1c,partly cloudy,daytime,city street
+b23a79d1-e434acaa-0000058.jpg,images/b23a79d1-e434acaa-0000058.jpg,b23a79d1-e434acaa,partly cloudy,dawn/dusk,highway
+b23a79d1-e434acaa-0000059.jpg,images/b23a79d1-e434acaa-0000059.jpg,b23a79d1-e434acaa,partly cloudy,dawn/dusk,highway
+b23a79d1-e434acaa-0000060.jpg,images/b23a79d1-e434acaa-0000060.jpg,b23a79d1-e434acaa,partly cloudy,dawn/dusk,highway
+b23a79d1-e434acaa-0000061.jpg,images/b23a79d1-e434acaa-0000061.jpg,b23a79d1-e434acaa,partly cloudy,dawn/dusk,highway
+b23a79d1-e434acaa-0000062.jpg,images/b23a79d1-e434acaa-0000062.jpg,b23a79d1-e434acaa,partly cloudy,dawn/dusk,highway
+b23b2649-1a78948d-0000006.jpg,images/b23b2649-1a78948d-0000006.jpg,b23b2649-1a78948d,partly cloudy,daytime,city street
+b23b2649-1a78948d-0000007.jpg,images/b23b2649-1a78948d-0000007.jpg,b23b2649-1a78948d,partly cloudy,daytime,city street
+b23b2649-1a78948d-0000008.jpg,images/b23b2649-1a78948d-0000008.jpg,b23b2649-1a78948d,partly cloudy,daytime,city street
+b23b2649-1a78948d-0000009.jpg,images/b23b2649-1a78948d-0000009.jpg,b23b2649-1a78948d,partly cloudy,daytime,city street
+b23b2649-1a78948d-0000010.jpg,images/b23b2649-1a78948d-0000010.jpg,b23b2649-1a78948d,partly cloudy,daytime,city street
+b23f7012-fab06dac-0000108.jpg,images/b23f7012-fab06dac-0000108.jpg,b23f7012-fab06dac,rainy,night,city street
+b23f7012-fab06dac-0000109.jpg,images/b23f7012-fab06dac-0000109.jpg,b23f7012-fab06dac,rainy,night,city street
+b23f7012-fab06dac-0000110.jpg,images/b23f7012-fab06dac-0000110.jpg,b23f7012-fab06dac,rainy,night,city street
+b23f7012-fab06dac-0000111.jpg,images/b23f7012-fab06dac-0000111.jpg,b23f7012-fab06dac,rainy,night,city street
+b23f7012-fab06dac-0000112.jpg,images/b23f7012-fab06dac-0000112.jpg,b23f7012-fab06dac,rainy,night,city street
+b242929f-3051abca-0000040.jpg,images/b242929f-3051abca-0000040.jpg,b242929f-3051abca,snowy,daytime,highway
+b242929f-3051abca-0000041.jpg,images/b242929f-3051abca-0000041.jpg,b242929f-3051abca,snowy,daytime,highway
+b242929f-3051abca-0000042.jpg,images/b242929f-3051abca-0000042.jpg,b242929f-3051abca,snowy,daytime,highway
+b242929f-3051abca-0000043.jpg,images/b242929f-3051abca-0000043.jpg,b242929f-3051abca,snowy,daytime,highway
+b242929f-3051abca-0000044.jpg,images/b242929f-3051abca-0000044.jpg,b242929f-3051abca,snowy,daytime,highway
+b242929f-3051abca-0000045.jpg,images/b242929f-3051abca-0000045.jpg,b242929f-3051abca,snowy,daytime,highway
+b24380ab-6dbeb908-0000003.jpg,images/b24380ab-6dbeb908-0000003.jpg,b24380ab-6dbeb908,rainy,night,highway
+b24380ab-6dbeb908-0000004.jpg,images/b24380ab-6dbeb908-0000004.jpg,b24380ab-6dbeb908,rainy,night,highway
+b24380ab-6dbeb908-0000005.jpg,images/b24380ab-6dbeb908-0000005.jpg,b24380ab-6dbeb908,rainy,night,highway
+b24380ab-6dbeb908-0000006.jpg,images/b24380ab-6dbeb908-0000006.jpg,b24380ab-6dbeb908,rainy,night,highway
+b2505382-de5238f0-0000090.jpg,images/b2505382-de5238f0-0000090.jpg,b2505382-de5238f0,clear,night,city street
+b2505382-de5238f0-0000091.jpg,images/b2505382-de5238f0-0000091.jpg,b2505382-de5238f0,clear,night,city street
+b2505382-de5238f0-0000092.jpg,images/b2505382-de5238f0-0000092.jpg,b2505382-de5238f0,clear,night,city street
+b250fb0c-01a1b8d3-0000073.jpg,images/b250fb0c-01a1b8d3-0000073.jpg,b250fb0c-01a1b8d3,clear,daytime,city street
+b250fb0c-01a1b8d3-0000074.jpg,images/b250fb0c-01a1b8d3-0000074.jpg,b250fb0c-01a1b8d3,clear,daytime,city street
+b250fb0c-01a1b8d3-0000075.jpg,images/b250fb0c-01a1b8d3-0000075.jpg,b250fb0c-01a1b8d3,clear,daytime,city street
+b251064f-4696b75e-0000061.jpg,images/b251064f-4696b75e-0000061.jpg,b251064f-4696b75e,overcast,daytime,highway
+b251064f-4696b75e-0000062.jpg,images/b251064f-4696b75e-0000062.jpg,b251064f-4696b75e,overcast,daytime,highway
+b251064f-4696b75e-0000063.jpg,images/b251064f-4696b75e-0000063.jpg,b251064f-4696b75e,overcast,daytime,highway
+b251064f-4696b75e-0000064.jpg,images/b251064f-4696b75e-0000064.jpg,b251064f-4696b75e,overcast,daytime,highway
+b251064f-4696b75e-0000065.jpg,images/b251064f-4696b75e-0000065.jpg,b251064f-4696b75e,overcast,daytime,highway
+b251064f-5f6b663e-0000156.jpg,images/b251064f-5f6b663e-0000156.jpg,b251064f-5f6b663e,overcast,daytime,city street
+b251064f-5f6b663e-0000157.jpg,images/b251064f-5f6b663e-0000157.jpg,b251064f-5f6b663e,overcast,daytime,city street
+b251064f-5f6b663e-0000158.jpg,images/b251064f-5f6b663e-0000158.jpg,b251064f-5f6b663e,overcast,daytime,city street
+b251064f-5f6b663e-0000159.jpg,images/b251064f-5f6b663e-0000159.jpg,b251064f-5f6b663e,overcast,daytime,city street
+b251064f-8d92db81-0000155.jpg,images/b251064f-8d92db81-0000155.jpg,b251064f-8d92db81,clear,daytime,city street
+b251064f-8d92db81-0000156.jpg,images/b251064f-8d92db81-0000156.jpg,b251064f-8d92db81,clear,daytime,city street
+b251064f-8d92db81-0000157.jpg,images/b251064f-8d92db81-0000157.jpg,b251064f-8d92db81,clear,daytime,city street
+b251064f-8d92db81-0000158.jpg,images/b251064f-8d92db81-0000158.jpg,b251064f-8d92db81,clear,daytime,city street
+b251b746-00138418-0000078.jpg,images/b251b746-00138418-0000078.jpg,b251b746-00138418,clear,night,city street
+b251b746-00138418-0000079.jpg,images/b251b746-00138418-0000079.jpg,b251b746-00138418,clear,night,city street
+b251b746-00138418-0000080.jpg,images/b251b746-00138418-0000080.jpg,b251b746-00138418,clear,night,city street
+b251b746-00138418-0000081.jpg,images/b251b746-00138418-0000081.jpg,b251b746-00138418,clear,night,city street
+b251b746-00138418-0000082.jpg,images/b251b746-00138418-0000082.jpg,b251b746-00138418,clear,night,city street
+b255cd6c-0bdf0ac7-0000109.jpg,images/b255cd6c-0bdf0ac7-0000109.jpg,b255cd6c-0bdf0ac7,snowy,night,highway
+b255cd6c-0bdf0ac7-0000110.jpg,images/b255cd6c-0bdf0ac7-0000110.jpg,b255cd6c-0bdf0ac7,snowy,night,highway
+b255cd6c-0bdf0ac7-0000111.jpg,images/b255cd6c-0bdf0ac7-0000111.jpg,b255cd6c-0bdf0ac7,snowy,night,highway
+b255cd6c-0bdf0ac7-0000112.jpg,images/b255cd6c-0bdf0ac7-0000112.jpg,b255cd6c-0bdf0ac7,snowy,night,highway
+b255cd6c-0bdf0ac7-0000113.jpg,images/b255cd6c-0bdf0ac7-0000113.jpg,b255cd6c-0bdf0ac7,snowy,night,highway
+b255cd6c-0bdf0ac7-0000114.jpg,images/b255cd6c-0bdf0ac7-0000114.jpg,b255cd6c-0bdf0ac7,snowy,night,highway
+b255cd6c-2f889586-0000119.jpg,images/b255cd6c-2f889586-0000119.jpg,b255cd6c-2f889586,snowy,daytime,city street
+b255cd6c-2f889586-0000120.jpg,images/b255cd6c-2f889586-0000120.jpg,b255cd6c-2f889586,snowy,daytime,city street
+b255cd6c-2f889586-0000121.jpg,images/b255cd6c-2f889586-0000121.jpg,b255cd6c-2f889586,snowy,daytime,city street
+b255cd6c-5ccba454-0000171.jpg,images/b255cd6c-5ccba454-0000171.jpg,b255cd6c-5ccba454,snowy,night,highway
+b255cd6c-5ccba454-0000172.jpg,images/b255cd6c-5ccba454-0000172.jpg,b255cd6c-5ccba454,snowy,night,highway
+b255cd6c-5ccba454-0000173.jpg,images/b255cd6c-5ccba454-0000173.jpg,b255cd6c-5ccba454,snowy,night,highway
+b255cd6c-5ccba454-0000174.jpg,images/b255cd6c-5ccba454-0000174.jpg,b255cd6c-5ccba454,snowy,night,highway
+b255cd6c-5ccba454-0000175.jpg,images/b255cd6c-5ccba454-0000175.jpg,b255cd6c-5ccba454,snowy,night,highway

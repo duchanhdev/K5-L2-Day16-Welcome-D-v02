@@ -1,10 +1,10 @@
-"""Fast parallel download of BDD100K MOT val frames for Day 16 - De D.
+"""Download a small BDD100K MOT val subset for Day 16 - De D.
 
-7 video sequences x 21 frames = 147 images. Each frame is a near-duplicate of
-its neighbours (5 Hz video); `video` id = scene_id (verified ground truth).
-
-Sequences are chosen so that the 7 coverage cells (weather x timeofday) are all
-different -> the coverage matrix has 7 populated cells instead of 1.
+Random 3-6 CONTIGUOUS frames per video sequence, spread over 24 sequences so
+that the coverage cells (weather x timeofday) stay diverse. Contiguous frames
+of a 5 Hz video are genuine near-duplicates - which is exactly what De D
+measures. `video` id = scene_id (verified ground truth, straight from the
+dataset).
 
 Source : dronefreak/BDD100K-MOT (repack of BDD100K MOT 2020, val split)
 License: BDD100K data license (non-commercial research/education)
@@ -18,6 +18,7 @@ import csv
 import io
 import json
 import os
+import random
 import time
 
 import requests
@@ -29,8 +30,9 @@ API = f"https://huggingface.co/api/datasets/{REPO}/tree/main/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data")
 IMG = os.path.join(OUT, "images")
-N_SEQ = 7
-N_FRAMES = 21
+N_SEQ = 24          # how many video sequences to sample from
+MIN_F, MAX_F = 3, 6 # random frames per sequence
+SEED = 16
 WORKERS = 24
 
 os.makedirs(IMG, exist_ok=True)
@@ -59,6 +61,7 @@ def get_bytes(path, tries=4):
 
 def main():
     t0 = time.time()
+    rng = random.Random(SEED)
 
     print("[1/4] MOT val metadata ...", flush=True)
     raw = get_bytes("data/metadata_validation.jsonl")
@@ -80,36 +83,44 @@ def main():
     meta = {x["filepath"].split("/")[-1].rsplit(".", 1)[0]: x for x in S}
     print(f"      {len(meta)} videos  ({time.time()-t0:.0f}s)", flush=True)
 
-    print("[3/4] picking sequences (distinct weather x timeofday cells) ...", flush=True)
-    # candidate per cell: longest sequence in each cell
-    best = {}
+    print("[3/4] picking sequences (round-robin over coverage cells) ...", flush=True)
+    cells = collections.defaultdict(list)
     for q, v in by_seq.items():
         m = meta.get(q)
-        if not m:
+        if not m or len(v) < MAX_F:
             continue
         cell = (lab(m, "weather"), lab(m, "timeofday"))
         if cell[0] == "undefined" or cell[1] == "undefined":
             continue
-        if len(v) < N_FRAMES:
-            continue
-        if cell not in best or len(v) > len(by_seq[best[cell]]):
-            best[cell] = q
-    # order cells by how many sequences they have (diverse first), keep 7
-    cells = sorted(best.items(), key=lambda kv: -sum(
-        1 for q in by_seq
-        if q in meta and (lab(meta[q], "weather"), lab(meta[q], "timeofday")) == kv[0]))
-    chosen = []
-    for cell, q in cells:
-        if len(chosen) >= N_SEQ:
+        cells[cell].append(q)
+
+    # round-robin over cells so the picked set spans many conditions
+    order = sorted(cells)
+    rng.shuffle(order)
+    picked = []
+    while len(picked) < N_SEQ:
+        added = False
+        for c in order:
+            if cells[c]:
+                picked.append((cells[c].pop(), c[0], c[1]))
+                added = True
+                if len(picked) >= N_SEQ:
+                    break
+        if not added:
             break
-        chosen.append((q, cell[0], cell[1], lab(meta[q], "scene")))
-    print(f"      {len(chosen)} sequences:")
-    for q, w, t, sc in chosen:
-        print(f"        {q}  {w:16s} x {t:10s} scene={sc}")
+
+    print(f"      {len(picked)} sequences:")
+    for q, w, t in picked:
+        print(f"        {q}  {w:16s} x {t}")
 
     jobs = []
-    for q, w, t, sc in chosen:
-        for f in sorted(tree(f"data/images/track/val/{q}"), key=lambda z: z["path"])[:N_FRAMES]:
+    for q, w, t in picked:
+        sc = lab(meta[q], "scene")
+        files = sorted(tree(f"data/images/track/val/{q}"), key=lambda z: z["path"])
+        k = rng.randint(MIN_F, MAX_F)
+        # take a CONTIGUOUS burst of k frames so they are genuine near-duplicates
+        start = rng.randint(0, len(files) - k)
+        for f in files[start:start + k]:
             jobs.append((q, w, t, sc, f["path"]))
 
     todo = [j for j in jobs if not os.path.exists(os.path.join(IMG, j[4].split("/")[-1]))]
@@ -151,6 +162,8 @@ def main():
     print(f"  images: {len(rows)}   scenes: {len({r['scene_id'] for r in rows})}")
     for k, v in sorted(collections.Counter((r['weather'], r['timeofday']) for r in rows).items()):
         print(f"  {k[0]:16s} x {k[1]:10s} = {v} images")
+    per = collections.Counter(r["scene_id"] for r in rows)
+    print(f"  frames/scene: min={min(per.values())} max={max(per.values())}")
 
 
 if __name__ == "__main__":
