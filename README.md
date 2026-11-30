@@ -2,6 +2,16 @@
 
 So sánh số ảnh trước khi gộp với số cảnh khác nhau sau khi gộp. Tìm các điều kiện còn thiếu và đề xuất thu bù. Đây là bài làm theo nhóm.
 
+## Nhóm nộp bài
+
+- Mã nhóm: `2A202603344`
+
+| Họ tên | MSSV |
+| --- | --- |
+| Nguyễn Đức Hạnh | 2A202603344 |
+| Nguyễn Tiến Thịnh | 2A202603354 |
+| Hoàng Mạnh Hùng | 2A202604046 |
+
 ## Nộp bài theo 4 bước
 
 1. Sao chép cả thư mục mẫu của đề D. Giữ nguyên tên tệp và tiêu đề cột CSV.
